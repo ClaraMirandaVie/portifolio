@@ -1,0 +1,321 @@
+
+.contact-section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 100px 48px 64px;
+  border-top: 1px solid var(--border);
+}
+
+/* Editorial details */
+
+.contact-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+}
+
+/* Contact heading */
+
+.contact-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 48px 0 64px;
+}
+
+.contact-introduction {
+  min-width: 0;
+}
+
+.contact-header h2 {
+  font-size: clamp(56px, 10vw, 140px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
+.contact-header h2 em {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  color: var(--accent);
+}
+
+/* Availability */
+
+.contact-availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.contact-status-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ADE80;
+  box-shadow: 0 0 12px #4ADE8050;
+}
+
+/* Temporary sculpture */
+
+.contact-sculpture {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: min(320px, 30vw);
+  aspect-ratio: 1;
+}
+
+.contact-bloom {
+  font-size: clamp(100px, 20vw, 280px);
+  line-height: 1;
+  background: var(--gradient-chrome);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: bloom-float 7s ease-in-out infinite;
+}
+
+@keyframes bloom-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-10deg);
+  }
+
+  50% {
+    transform: translateY(-16px) rotate(10deg);
+  }
+}
+
+/* Contact links */
+
+.contact-links {
+  border-top: 1px solid var(--border);
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background var(--transition-normal);
+}
+
+.contact-link:hover {
+  background: var(--surface);
+}
+
+.contact-link-main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+  min-width: 0;
+  padding: 28px 12px;
+}
+
+.contact-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent);
+  transition:
+    background var(--transition-normal),
+    color var(--transition-normal);
+}
+
+.contact-link-main:hover .contact-icon {
+  background: var(--accent);
+  color: var(--background);
+}
+
+.contact-link-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-link-info h3 {
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.contact-link-info p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+  flex-shrink: 0;
+  color: var(--text-secondary);
+  transition:
+    color var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.contact-link-main:hover .contact-arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+/* Copy email button */
+
+.contact-copy {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-right: 12px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-primary);
+  transition:
+    color var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.contact-copy:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.contact-feedback {
+  min-height: 24px;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+}
+
+/* Editorial ending */
+
+.contact-end {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 64px 20px 40px;
+  }
+
+  .contact-header {
+    margin: 32px 0 40px;
+    gap: 16px;
+  }
+
+  .contact-header h2 {
+    font-size: clamp(44px, 10vw, 80px);
+  }
+
+  .contact-link-main {
+    gap: 16px;
+    padding: 20px 4px;
+  }
+
+  .contact-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-sculpture {
+    width: 25vw;
+  }
+
+  .contact-bloom {
+    font-size: 25vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-sculpture {
+    align-self: center;
+    width: 140px;
+  }
+
+  .contact-bloom {
+    font-size: 140px;
+  }
+
+  .contact-link {
+    gap: 8px;
+  }
+
+  .contact-link-main {
+    gap: 12px;
+  }
+
+  .contact-link-info p {
+    font-size: 12px;
+  }
+
+  .contact-copy {
+    margin-right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-bloom {
+    animation: none;
+  }
+}
+
+/* Cyber Bloom sculpture */
+
+.contact-sculpture {
+  position: relative;
+  width: clamp(160px, 30vw, 380px);
+  aspect-ratio: 1;
+  flex-shrink: 0;
+}
+
+.contact-sculpture .cyber-sculpture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .contact-sculpture {
+    width: clamp(120px, 25vw, 220px);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-sculpture {
+    width: 180px;
+    align-self: center;
+  }
+}

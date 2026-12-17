@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "about": "Sobre",
+    "skills": "Tecnologias",
+    "education": "Formação",
+    "resume": "Currículo",
+    "contact": "Contato"
+  },
+  "hero": {
+    "label": "PORTFÓLIO / 2026",
+    "title": "Estrutura Clean.",
+    "subtitle": "Alma Cyber.",
+    "role": "Estudante de Ciência da Computação",
+    "description": "Explorando a interseção entre tecnologia, design e criatividade.",
+    "cta": "Explore meus projetos"
+  },
+  "sections": {
+    "projects": "Projetos Selecionados",
+    "about": "Por Trás do Código",
+    "skills": "Ferramentas e Tecnologias",
+    "education": "Formação e Certificações",
+    "resume": "Currículo",
+    "contact": "Vamos Conversar"
+  },
+  "projects": {
+    "heading": "Projetos",
+    "headingAccent": "Selecionados.",
+    "description": "Uma coleção de ideias transformadas em realidade através de código, criatividade e experimentação.",
+    "countLabel": "PROJETOS SELECIONADOS",
+    "viewAll": "Explorar GitHub",
+    "categories": {
+      "snake": "Desenvolvimento de Jogos",
+      "sigeas": "Desenvolvimento de Software",
+      "task-manager": "Desenvolvimento de Aplicações",
+      "parking": "Desenvolvimento Mobile",
+      "condominium": "Desenvolvimento Full-Stack",
+      "mystic-market": "Desenvolvimento Web"
+    }
+  },
+  "about": {
+    "heading": "Por Trás",
+    "headingAccent": "do Código.",
+    "introTitle": "Muito além do código.",
+    "paragraph1": "Sou Clara Miranda Vieira, estudante de Ciência da Computação na Unisinos, com formação técnica em Desenvolvimento de Sistemas para Internet pelo SENAC.",
+    "paragraph2": "Tenho interesse em desenvolvimento de software, inteligência artificial e design digital. Gosto de explorar novas tecnologias e transformar ideias em experiências funcionais, significativas e visualmente interessantes.",
+    "paragraph3": "Além da programação, sou apaixonada por moda, arte e cultura visual. Esses interesses influenciam meu processo criativo e minha maneira de explorar a tecnologia, unindo curiosidade, raciocínio lógico e experimentação.",
+    "locationLabel": "Localização",
+    "location": "Rio Grande do Sul, Brasil",
+    "educationLabel": "Formação atual",
+    "education": "Ciência da Computação — Unisinos",
+    "interestsLabel": "Áreas de interesse",
+    "interests": "Desenvolvimento de Software, IA e Programação Criativa",
+    "signature": "Onde a lógica encontra a criatividade."
+  },
+  "techStack": {
+    "heading": "Ferramentas",
+    "headingAccent": "e Tecnologias.",
+    "description": "As linguagens, tecnologias e ferramentas que utilizo no desenvolvimento de projetos digitais.",
+    "categories": {
+      "languages": "Linguagens e Fundamentos Web",
+      "frameworks": "Frameworks, Bibliotecas e Ambientes",
+      "backend": "Bancos de Dados e Backend",
+      "tools": "Design e Desenvolvimento",
+      "exploring": "Explorando Atualmente"
+    }
+  },
+  "contact": {
+    "heading": "Vamos",
+    "headingAccent": "Conversar.",
+    "copyEmail": "Copiar endereço de e-mail",
+    "copied": "E-mail copiado.",
+    "copyError": "Não foi possível copiar. Copie o e-mail manualmente."
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  },
+  "common": {
+    "viewProject": "Ver Projeto",
+    "viewCode": "Ver Código",
+    "downloadResume": "Baixar Currículo",
+    "viewResume": "Visualizar Currículo",
+    "available": "Disponível para oportunidades de estágio",
+    "switchTheme": "Alternar tema de cores",
+    "switchLanguage": "Alternar para inglês"
+  }
+}

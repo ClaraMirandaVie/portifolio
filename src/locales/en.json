@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Work",
+    "about": "About",
+    "skills": "Tech Stack",
+    "education": "Education",
+    "resume": "Resume",
+    "contact": "Contact"
+  },
+  "hero": {
+    "label": "PORTFOLIO / 2026",
+    "title": "Clean Structure.",
+    "subtitle": "Cyber Soul.",
+    "role": "Computer Science Student",
+    "description": "Exploring the intersection of technology, design and creativity.",
+    "cta": "Explore my work"
+  },
+  "sections": {
+    "projects": "Selected Work",
+    "about": "Behind the Code",
+    "skills": "Tools of the Trade",
+    "education": "Education & Certifications",
+    "resume": "Resume",
+    "contact": "Let's Connect"
+  },
+  "projects": {
+    "heading": "Selected",
+    "headingAccent": "Work.",
+    "description": "A collection of ideas turned into reality through code, creativity and experimentation.",
+    "countLabel": "SELECTED PROJECTS",
+    "viewAll": "Explore GitHub",
+    "categories": {
+      "snake": "Game Development",
+      "sigeas": "Software Development",
+      "task-manager": "Application Development",
+      "parking": "Mobile Development",
+      "condominium": "Full-Stack Development",
+      "mystic-market": "Web Development"
+    }
+  },
+  "about": {
+    "heading": "Behind",
+    "headingAccent": "the Code.",
+    "introTitle": "More than just code.",
+    "paragraph1": "I'm Clara Miranda Vieira, a Computer Science student at Unisinos with a technical background in Web Systems Development from SENAC.",
+    "paragraph2": "I'm interested in software development, artificial intelligence and digital design. I enjoy exploring new technologies and transforming ideas into functional, meaningful and visually engaging experiences.",
+    "paragraph3": "Beyond programming, I'm passionate about fashion, art and visual culture. These interests influence my creative process and the way I approach technology, bringing together curiosity, logical thinking and experimentation.",
+    "locationLabel": "Based in",
+    "location": "Rio Grande do Sul, Brazil",
+    "educationLabel": "Currently studying",
+    "education": "Computer Science — Unisinos",
+    "interestsLabel": "Interested in",
+    "interests": "Software Development, AI & Creative Coding",
+    "signature": "Where logic meets creativity."
+  },
+  "techStack": {
+    "heading": "Tools of",
+    "headingAccent": "the Trade.",
+    "description": "The languages, technologies and tools I use to develop digital projects.",
+    "categories": {
+      "languages": "Languages & Web Fundamentals",
+      "frameworks": "Frameworks, Libraries & Runtimes",
+      "backend": "Databases & Backend",
+      "tools": "Design & Development",
+      "exploring": "Currently Exploring"
+    }
+  },
+  "contact": {
+    "heading": "Let's",
+    "headingAccent": "Connect.",
+    "copyEmail": "Copy email address",
+    "copied": "Email copied to clipboard.",
+    "copyError": "Unable to copy. Please copy the email manually."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "common": {
+    "viewProject": "View Project",
+    "viewCode": "View Code",
+    "downloadResume": "Download Resume",
+    "viewResume": "View Resume",
+    "available": "Open to internship opportunities",
+    "switchTheme": "Switch color theme",
+    "switchLanguage": "Switch to Portuguese"
+  }
+}

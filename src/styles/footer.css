@@ -1,0 +1,117 @@
+
+.footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.footer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: var(--max-width);
+  min-height: 110px;
+  margin: 0 auto;
+  padding: 24px 48px;
+}
+
+/* Brand */
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-primary);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+}
+
+.footer-brand svg {
+  color: var(--accent);
+  transition: transform var(--transition-normal);
+}
+
+.footer-brand:hover svg {
+  transform: rotate(30deg);
+}
+
+/* Copyright */
+
+.footer-copyright {
+  text-align: center;
+}
+
+.footer-copyright p {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-primary);
+}
+
+.footer-copyright span {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+/* Back to top */
+
+.footer-back-to-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+  transition:
+    color var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.footer-back-to-top:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.footer-back-to-top svg {
+  transition: transform var(--transition-normal);
+}
+
+.footer-back-to-top:hover svg {
+  transform: translateY(-3px);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 24px 20px;
+    gap: 16px;
+  }
+
+  .footer-back-to-top {
+    width: 44px;
+    padding: 0;
+  }
+
+  .footer-back-to-top span {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    flex-wrap: wrap;
+  }
+
+  .footer-copyright {
+    order: 3;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+}

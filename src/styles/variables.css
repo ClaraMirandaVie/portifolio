@@ -1,0 +1,58 @@
+
+:root {
+  /* Typography */
+  --font-primary: 'Space Grotesk', sans-serif;
+  --font-editorial: 'Instrument Serif', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  /* Brand colors */
+  --cyber-pink: #F7A9D5;
+  --electric-blue: #555BFF;
+  --chrome: #B9C2D0;
+  --lavender: #C4B5FD;
+
+  /* Light theme */
+  --background: #FAFAFA;
+  --surface: #FFFFFF;
+  --text-primary: #181823;
+  --text-secondary: #626270;
+  --border: #E4E4EB;
+  --accent: #555BFF;
+
+  /* Gradients */
+  --gradient-cyber: linear-gradient(
+    135deg,
+    #F7A9D5,
+    #C4B5FD,
+    #555BFF
+  );
+
+  --gradient-chrome: linear-gradient(
+    135deg,
+    #FFFFFF,
+    #B9C2D0,
+    #F7A9D5,
+    #555BFF
+  );
+
+  /* Layout */
+  --max-width: 1440px;
+  --section-padding: 120px;
+  --border-radius: 16px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s ease;
+  --transition-slow: 0.8s ease;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --background: #13121A;
+  --surface: #1E1D28;
+  --text-primary: #FAFAFA;
+  --text-secondary: #B5B5C5;
+  --border: #33323F;
+  --accent: #F7A9D5;
+}

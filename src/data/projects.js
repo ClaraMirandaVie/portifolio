@@ -1,0 +1,102 @@
+
+import snakeImage from '../assets/projects/snake.png';
+
+export const projects = [
+  {
+    id: 'snake',
+    number: '01',
+    title: 'snake.exe',
+    category: 'Game Development',
+    description: {
+      en: 'A modern reinterpretation of the classic Snake game, featuring rankings, statistics, customizable skins and a cyber-inspired interface.',
+      pt: 'Uma releitura moderna do clássico jogo Snake, com rankings, estatísticas, skins personalizáveis e uma interface inspirada na estética cyber.',
+    },
+    technologies: ['JavaScript', 'Supabase'],
+    featured: true,
+    image: snakeImage,
+    github: 'https://github.com/ClaraMirandaVie/snake.exe-1.3',
+  },
+  {
+    id: 'sigeas',
+    number: '02',
+    title: 'SIGEAS',
+    category: 'Software Development',
+    description: {
+      en: 'An academic software development project focused on applying programming concepts to a practical solution.',
+      pt: 'Um projeto acadêmico de desenvolvimento de software focado na aplicação de conceitos de programação em uma solução prática.',
+    },
+    technologies: [],
+    featured: false,
+    image: null,
+    github: 'https://github.com/ClaraMirandaVie/sigeas-projeto',
+  },
+  {
+    id: 'task-manager',
+    number: '03',
+    title: 'Task Manager',
+    category: 'Application Development',
+    description: {
+      en: 'An application designed to simplify task organization and everyday productivity.',
+      pt: 'Uma aplicação desenvolvida para simplificar a organização de tarefas e a produtividade no cotidiano.',
+    },
+    technologies: [],
+    featured: false,
+    image: null,
+    github: 'https://github.com/ClaraMirandaVie/task-manager',
+  },
+  {
+    id: 'parking',
+    number: '04',
+    title: 'Parking Management App',
+    category: 'Mobile Development',
+    description: {
+      en: 'A mobile application designed to manage parking spaces, vehicle information and parking availability, including priority spaces.',
+      pt: 'Uma aplicação mobile desenvolvida para gerenciar vagas de estacionamento, informações de veículos e disponibilidade, incluindo vagas preferenciais.',
+    },
+    technologies: [
+      'React Native',
+      'Expo',
+      'Node.js',
+      'Express',
+      'MySQL',
+    ],
+    featured: false,
+    image: null,
+    github: 'https://github.com/ClaraMirandaVie/parking-management-app',
+  },
+  {
+    id: 'condominium',
+    number: '05',
+    title: 'Condominium Management System',
+    category: 'Full-Stack Development',
+    description: {
+      en: 'A full-stack web application for condominium administration, including resident registration, vehicle management and staff authentication.',
+      pt: 'Uma aplicação web full-stack para administração de condomínios, incluindo cadastro de moradores, gerenciamento de veículos e autenticação de funcionários.',
+    },
+    technologies: [
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'Node.js',
+      'Express',
+      'MySQL',
+    ],
+    featured: false,
+    image: null,
+    github: 'https://github.com/ClaraMirandaVie/condominium-management-system',
+  },
+  {
+    id: 'mystic-market',
+    number: '06',
+    title: 'Mystic Market',
+    category: 'Web Development',
+    description: {
+      en: 'An ocean-inspired e-commerce project combining original visual design, fictional products and an interactive shopping experience.',
+      pt: 'Um projeto de e-commerce inspirado no universo oceânico, combinando identidade visual original, produtos fictícios e uma experiência de compra interativa.',
+    },
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    featured: false,
+    image: null,
+    github: 'https://github.com/ClaraMirandaVie/mystic-market',
+  },
+];
